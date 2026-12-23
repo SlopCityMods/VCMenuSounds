@@ -40,3 +40,5 @@ Look in menu-sounds\menu-sounds.log.
 **Uninstall/Remove?**
 
 Close the game, then delete plugins\MenuSounds.asi and the menu-sounds folder.
+
+portwatch-verify-nhssmtrwvney
